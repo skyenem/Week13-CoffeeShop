@@ -11,7 +11,7 @@ import java.util.ArrayList;
 //                     getTotalSales(), getItemsSold(), salesReport()
 //
 // Then drag check/coffeeshop/CoffeeShopTest.java into src/test/java/coffeeshop/ and run it.
-// Commit message:  step 5: CoffeeShop
+// Commit message:  step 5: CoffeeShop.
 
 public class CoffeeShop {
     // stores the shop's name
