@@ -14,7 +14,7 @@ import java.util.ArrayList;
 //                     getSubtotal(), applyCoupon(), getDiscount(), getTotal(), toString()
 //
 // Then drag check/coffeeshop/OrderTest.java into src/test/java/coffeeshop/ and run it.
-// Commit message:  step 4: Order
+// Commit message:  step 4: Order.
 
 public class Order {
 
