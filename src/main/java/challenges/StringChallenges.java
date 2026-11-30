@@ -17,7 +17,7 @@ public class StringChallenges {
         if (name.length() > 3) {
             name = name.substring(0, 3);
         }
-        return name.toUpperCase() + "-" + Character.toUpperCase(size);   // YOUR CODE
+        return name.toUpperCase() + "-" + Character.toUpperCase(size);
     }
 
     // Write a customer's name on the cup neatly: no spaces at the ends, the first letter
@@ -30,7 +30,7 @@ public class StringChallenges {
         if (name.isEmpty()) {
             return "Guest";
         }
-        return name.substring(0, 1).toUpperCase() + name.substring(1);   // YOUR CODE
+        return name.substring(0, 1).toUpperCase() + name.substring(1);
     }
 
     // How many times does word show up in order? Capital and small letters count the same.
@@ -51,7 +51,7 @@ public class StringChallenges {
             count++;
             index = order.indexOf(word, index + word.length());
         }
-        return count;   // YOUR CODE
+        return count;
     }
 
     // One line of a receipt. The name, then dots until the line is 20 characters long,
@@ -63,6 +63,6 @@ public class StringChallenges {
         while (name.length() < 20) {
             name += ".";
         }
-        return name + "$" + String.format("%.2f", price);   // YOUR CODE
+        return name + "$" + String.format("%.2f", price);
     }
 }
