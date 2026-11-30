@@ -19,7 +19,7 @@ public class LogicChallenges {
         } else if (size == 'L' || size == 'l') {
             return 1.00;
         }
-        return -1.0;   // YOUR CODE
+        return -1.0;
     }
 
     // Happy hour on a weekday is from hour 14 to hour 16 (2 PM to 4 PM), both included.
@@ -31,7 +31,7 @@ public class LogicChallenges {
         if (weekend) {
             return hour >= 12 && hour <= 17;
         }
-        return hour >= 14 && hour <= 16;   // YOUR CODE
+        return hour >= 14 && hour <= 16;
     }
 
     // A loyalty card gets one stamp per drink. Every 10 stamps is one free drink.
@@ -44,7 +44,7 @@ public class LogicChallenges {
         if (stamps < 0 || bought < 0) {
             return 0;
         }
-        return (int) (((long) stamps + bought) / 10);   // YOUR CODE
+        return (int) (((long) stamps + bought) / 10);
     }
 
     // The fewest coins that make the change. Coins are 25, 10, 5 and 1 cents.
@@ -63,6 +63,6 @@ public class LogicChallenges {
         cents = cents % 10;
         coins += cents / 5;
         cents = cents % 5;
-        return coins + cents;   // YOUR CODE
+        return coins + cents;
     }
 }
