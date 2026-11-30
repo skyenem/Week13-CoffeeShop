@@ -3,7 +3,7 @@ package challenges;
 // SECTION C: Arrays. for loops over an array, and a 2D array.
 // The test is src/test/java/challenges/ArrayChallengesTest.java.
 // Change only the lines marked YOUR CODE. Each method says what to give back.
-// Refresh: Part 08 (for loops and nested loops), Part 10 (arrays and 2D arrays)..
+// Refresh: Part 08 (for loops and nested loops), Part 10 (arrays and 2D arrays)...
 
 public class ArrayChallenges {
 
