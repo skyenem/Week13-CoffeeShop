@@ -37,7 +37,7 @@ public class MenuItem {
     }
 
     @Override
-    // shows the name and price with two decimal places
+    // shows the name and price with two decimal places.
     public String toString() {
         return name + " - $" + String.format("%.2f", getPrice());
     }
