@@ -20,7 +20,7 @@ public class ListChallenges {
                 available.add(item);
             }
         }
-        return available;   // YOUR CODE
+        return available;
     }
 
     // The longest name in the list. If two tie, give back the first one.
@@ -34,7 +34,7 @@ public class ListChallenges {
                 longest = name;
             }
         }
-        return longest;   // YOUR CODE
+        return longest;
     }
 
     // Did any name order twice? Give back true if the same String (exactly, with equals)
@@ -50,6 +50,6 @@ public class ListChallenges {
                 }
             }
         }
-        return false;   // YOUR CODE
+        return false;
     }
 }
