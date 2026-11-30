@@ -11,7 +11,7 @@ package coffeeshop;
 //   3 methods:       isHeated(), and the overrides getPrice(), toString()
 //
 // Then drag check/coffeeshop/FoodTest.java into src/test/java/coffeeshop/ and run it.
-// Commit message (after Drink is green too):  step 2: Drink and Food
+// Commit message (after Drink is green too):  step 2: Drink and Food.
 
 public class Food extends MenuItem {
     public static final double HEAT_FEE = 0.50;
