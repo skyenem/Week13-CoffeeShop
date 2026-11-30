@@ -10,7 +10,7 @@ import java.util.ArrayList;
 //   3 methods:       size(), getItem(int number), toString()
 //
 // Then drag check/coffeeshop/MenuTest.java into src/test/java/coffeeshop/ and run it.
-// Commit message:  step 3: Menu
+// Commit message:  step 3: Menu.
 
 public class Menu {
     private ArrayList<MenuItem> items;
